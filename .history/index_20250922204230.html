@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constelación de Habilidades</title>
+    <style>
+        body { margin: 0; overflow: hidden; background-color: #00000a; }
+        canvas { display: block; }
+
+        /* Contenedor para logos de HABILIDADES (las grandes) */
+        .skill-container .logo {
+            max-width: 60px;
+            max-height: 60px;
+            width: auto;
+            height: auto;
+        }
+        
+        /* Contenedor INTERACTIVO para PROYECTOS (las pequeñas) */
+        .project-container {
+            position: relative;
+            pointer-events: auto;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* Para depurar, puedes añadir un borde: border: 1px solid red; */
+        }
+
+        /* Logos de Proyectos (si existen) */
+        .project-container .logo {
+            max-width: 40px;
+            max-height: 40px;
+        }
+
+        /* Texto de Proyectos (si no hay logo) */
+        .project-container .text {
+            color: #fff;
+            font-family: sans-serif;
+            font-size: 14px;
+            padding: 5px 10px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 5px;
+        }
+
+        /* El menú hover que contiene la descripción */
+        .tooltip {
+            position: absolute;
+            bottom: 120%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(20, 20, 30, 0.9);
+            border: 1px solid rgba(100, 200, 255, 0.5);
+            color: #fff;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-family: sans-serif;
+            width: 220px;
+            text-align: center;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .project-container:hover .tooltip {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.163.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.163.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>

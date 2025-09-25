@@ -1,0 +1,100 @@
+{
+  "skills": [
+    {
+      "name": "Python",
+      "logo": "logos/python.png",
+      "position": [6, 3, 0],
+      "projects": [
+        {
+          "name": "API con Django",
+          "position": [7, 1, 1],
+          "description": "Backend robusto para una aplicación móvil, con autenticación JWT.",
+          "url": "https://github.com/tu_usuario/tu_repo_django"
+        },
+        {
+          "name": "Web Scraper",
+          "position": [8, 4, -1],
+          "description": "Script para extraer datos de precios de productos de forma automatizada.",
+          "url": "https://github.com/tu_usuario/tu_repo_scraper"
+        }
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "logo": "logos/javascript-1.png",
+      "position": [-6, 3, 0],
+      "projects": [
+        {
+          "name": "React",
+          "logo": "logos/react.png",
+          "position": [-8, 1, -1],
+          "description": "Interfaz de usuario para una aplicación de e-commerce construida con React.",
+          "url": "https://github.com/tu_usuario/tu_repo_react"
+        },
+        {
+          "name": "Node.js Backend",
+          "position": [-7, 5, 1],
+          "description": "Servidor con Express.js para manejar peticiones de una app en tiempo real.",
+          "url": "https://github.com/tu_usuario/tu_repo_nodejs"
+        }
+      ]
+    },
+    {
+      "name": "PHP",
+      "logo": "logos/php.png",
+      "position": [0, -6, 0],
+      "projects": [
+        {
+          "name": "Sitio con Laravel",
+          "position": [2, -7, 1],
+          "description": "Plataforma de gestión de contenidos con panel de administración a medida.",
+          "url": "https://github.com/tu_usuario/tu_repo_laravel"
+        },
+        {
+          "name": "Plugin de WordPress",
+          "position": [-2, -7, -1],
+          "description": "Plugin personalizado para integrar un sistema de reservas en WordPress.",
+          "url": "https://github.com/tu_usuario/tu_repo_wordpress"
+        }
+      ]
+    },
+    {
+      "name": "HTML",
+      "logo": "logos/html.png",
+      "position": [-5, -4, 1],
+      "projects": [
+        {
+          "name": "Maquetación Web",
+          "position": [-6, -6, 2],
+          "description": "Landing page estática y optimizada para SEO, basada en un diseño de Figma.",
+          "url": "https://github.com/tu_usuario/tu_repo_maquetacion"
+        },
+        {
+          "name": "Formularios Interactivos",
+          "position": [-4, -2, 0],
+          "description": "Formulario de registro con validación en tiempo real usando solo HTML5 y JS.",
+          "url": "https://github.com/tu_usuario/tu_repo_formularios"
+        }
+      ]
+    },
+    {
+      "name": "CSS",
+      "logo": "logos/css.png",
+      "position": [5, -4, -1],
+      "projects": [
+        {
+          "name": "Diseño Responsivo",
+          "position": [6, -6, -2],
+          "description": "Portfolio personal adaptable a móviles, tablets y escritorio con Flexbox y Grid.",
+          "url": "https://github.com/tu_usuario/tu_repo_responsivo"
+        },
+        {
+          "name": "Animaciones CSS",
+          "position": [4, -2, 0],
+          "description": "Galería de imágenes con efectos de transición y animaciones al hacer hover.",
+          "url": "https://github.com/tu_usuario/tu_repo_animaciones"
+        }
+      ]
+    }
+  ]
+}

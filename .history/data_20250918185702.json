@@ -1,0 +1,42 @@
+{
+  "skills": [
+    {
+      "name": "JavaScript",
+      "position": [-5, 2, 0],
+      "projects": [
+        {
+          "name": "./logos",
+          "position": [-7, 4, -2]
+        },
+        {
+          "name": "HTML",
+          "position": [-4, 5, 1]
+        }
+      ]
+    },
+    {
+      "name": "Python",
+      "position": [5, -2, 0],
+      "projects": [
+        {
+          "name": "Resume",
+          "position": [7, -4, 2]
+        },
+        {
+          "name": "React",
+          "position": [4, -5, -1]
+        }
+      ]
+    },
+    {
+      "name": "Three.js",
+      "position": [0, 0, -3],
+      "projects": [
+        {
+          "name": "Portafolio",
+          "position": [0, 2, -5]
+        }
+      ]
+    }
+  ]
+}

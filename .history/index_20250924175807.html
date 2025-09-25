@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego MS - Portfolio Interactivo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Estilos para Habilidades y Proyectos (del main.js) */
+        .skill-container .logo {
+            max-width: 60px;
+            max-height: 60px;
+            width: auto;
+            height: auto;
+        }
+
+        .project-container {
+            position: relative;
+            pointer-events: auto;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .project-container .logo {
+            max-width: 40px;
+            max-height: 40px;
+        }
+
+        .project-container .text {
+            color: #fff;
+            font-family: sans-serif;
+            font-size: 14px;
+            padding: 5px 10px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 5px;
+        }
+
+        /* Estilos para el Tooltip (la descripción) */
+        .tooltip {
+            position: absolute;
+            bottom: 120%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(20, 20, 30, 0.9);
+            border: 1px solid rgba(100, 200, 255, 0.5);
+            color: #fff;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-family: sans-serif;
+            width: 220px;
+            text-align: center;
+            pointer-events: none; /* Importante para que no interfiera */
+            opacity: 0; /* Por defecto, es invisible */
+            transition: opacity 0.3s ease;
+        }
+
+        /* Regla Mágica: Hace visible el tooltip al pasar el ratón por encima del contenedor */
+        .project-container:hover .tooltip {
+            opacity: 1;
+        }
+    </style>
+    </head>
+<body>
+
+    <div id="constellation-container"></div>
+
+    <div id="panel-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <aside id="info-panel">
+        <div class="panel-content">
+            <img src="assets/pp.jpg" alt="Foto profesional de Diego" class="profile-picture">
+            <h1>Diego Mier</h1>
+            <p class="subtitle">Web Developer </p>
+            <p class="intro">
+               I'm Diego, a web developer in training with a deep passion for building and learning in the digital world. This portfolio is a journal of my journey, where each project represents a new challenge and a skill I've picked up along the way. Take a look and follow my growth!
+            </p>
+        </div>
+        
+        <footer class="contact-links">
+            <div class="contact-item">
+                <span>✉️</span>
+                <span id="email-address">diegomisa95@gmail.com</span>
+            </div>
+            <a href="https://github.com/Diegoms0595" target="_blank" title="GitHub" class="contact-item">
+                <span>💻</span>
+                <span>GitHub</span>
+            </a>
+            <a href="cv.pdf" download="cv.pdf" class="contact-item" title="Curriculum vitae">
+                <span>📄</span>
+                <span> CV</span>
+            </a>
+        </footer>
+    </aside>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.163.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.163.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="main.js"></script>
+
+    <script>
+        const panelToggle = document.getElementById('panel-toggle');
+        const infoPanel = document.getElementById('info-panel');
+
+        panelToggle.addEventListener('click', () => {
+            infoPanel.classList.toggle('is-open');
+            panelToggle.classList.toggle('is-active');
+        });
+    </script>
+
+</body>
+</html>

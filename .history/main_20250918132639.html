@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Mi Portafolio 3D</title>
+    <style>
+      body { margin: 0; }
+      canvas { display: block; }
+      #label-container {
+        position: absolute;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+      }
+      .label {
+        font-family: sans-serif;
+        color: #fff;
+        font-size: 14px;
+        text-shadow: 0 0 5px #000;
+        background: rgba(0, 0, 0, 0.5);
+        padding: 4px 8px;
+        border-radius: 4px;
+      }
+    </style>
+    <script src="https://unpkg.com/three@0.165.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/three@0.165.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="https://unpkg.com/three@0.165.0/examples/js/renderers/CSS2DRenderer.js"></script>
+  </head>
+  <body>
+    <div id="label-container"></div>
+    <script src="main.js"></script>
+  </body>
+</html>

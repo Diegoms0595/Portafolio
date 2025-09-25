@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constelación de Habilidades</title>
+    <style>
+        body { margin: 0; overflow: hidden; background-color: #00000a; }
+        canvas { display: block; }
+        
+        .label {
+            color: #ffffff;
+            font-family: sans-serif;
+            padding: 5px 10px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 5px;
+        }
+
+        /* --- INICIO DEL CÓDIGO CORREGIDO --- */
+        
+        /* 1. Definimos un "marco" de tamaño fijo y centramos su contenido */
+        .logo-container {
+            position: relative;
+            pointer-events: auto;
+            width: 60px;  /* Tamaño fijo del marco */
+            height: 60px; /* Tamaño fijo del marco */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        /* 2. Le decimos a la imagen que llene el marco lo más posible */
+        .logo-image {
+            max-width: 100%;  /* Ocupa el 100% del ancho del marco como máximo */
+            max-height: 100%; /* Ocupa el 100% del alto del marco como máximo */
+            width: auto;
+            height: auto;
+            cursor: pointer;
+        }
+        
+        /* --- FIN DEL CÓDIGO CORREGIDO --- */
+        
+        .tooltip {
+            position: absolute;
+            bottom: 110%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.85);
+            color: #fff;
+            padding: 8px 12px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-family: sans-serif;
+            width: 200px;
+            text-align: center;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .tooltip.visible {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.163.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.163.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>

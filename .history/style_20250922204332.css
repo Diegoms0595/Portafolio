@@ -1,0 +1,137 @@
+:root {
+    --primary-glow-color: rgba(0, 255, 255, 0.7);
+    --primary-text-color: #f0f0f0;
+    --background-color: #00000a;
+    --panel-background: rgba(10, 15, 30, 0.8);
+    --panel-border: rgba(0, 255, 255, 0.3);
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--background-color);
+    color: var(--primary-text-color);
+    overflow: hidden;
+}
+
+/* --- Capa de Fondo: La Constelación --- */
+#constellation-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1; 
+}
+
+/* --- Capa de Contenido: El Panel Lateral --- */
+#info-panel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2; /* Encima de la constelación */
+    
+    width: 380px; /* Ancho del panel */
+    height: 100vh;
+    box-sizing: border-box;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Empuja el footer hacia abajo */
+    
+    background: var(--panel-background);
+    border-right: 1px solid var(--panel-border);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    
+    padding: 40px;
+    animation: slideIn 0.7s ease-out forwards;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+}
+
+.panel-content {
+    text-align: left;
+}
+
+.profile-picture {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-glow-color);
+    box-shadow: 0 0 15px var(--primary-glow-color);
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.2em;
+    margin: 0;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 1.1em;
+    font-weight: 300;
+    color: var(--primary-glow-color);
+    margin: 5px 0 20px 0;
+}
+
+.intro {
+    line-height: 1.7;
+    font-weight: 300;
+    font-size: 0.95em;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.contact-links a {
+    color: var(--primary-text-color);
+    text-decoration: none;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    padding: 5px;
+}
+
+.contact-links a:hover {
+    color: var(--primary-glow-color);
+    transform: translateX(5px);
+}
+
+/* --- Estilos para los elementos de Three.js (sin cambios) --- */
+.skill-container .logo { max-width: 60px; max-height: 60px; }
+.project-container { pointer-events: auto; cursor: pointer; }
+.project-container .logo { max-width: 40px; max-height: 40px; }
+.project-container .text { color: #fff; font-size: 14px; padding: 5px 10px; background: rgba(0, 0, 0, 0.7); border-radius: 5px; }
+.tooltip { position: absolute; bottom: 120%; left: 50%; transform: translateX(-50%); background: var(--panel-background); border: 1px solid var(--panel-border); color: #fff; padding: 10px; border-radius: 5px; font-size: 14px; width: 220px; text-align: center; pointer-events: none; opacity: 0; transition: opacity 0.3s ease; }
+.project-container:hover .tooltip { opacity: 1; }
+
+/* --- Responsive para móviles --- */
+@media (max-width: 768px) {
+    #info-panel {
+        width: 100%;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid var(--panel-border);
+        animation: slideDown 0.7s ease-out forwards;
+    }
+    @keyframes slideDown {
+        from { transform: translateY(-100%); }
+        to { transform: translateY(0); }
+    }
+    .panel-content { text-align: center; }
+    .contact-links {
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+        margin-top: 20px;
+    }
+}

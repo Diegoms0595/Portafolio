@@ -1,0 +1,29 @@
+{
+  "skills": [
+    {
+      "name": "Python",
+      "logo": "/logos/python-5.png",
+      "position": [5, -2, 0],
+      "projects": [
+        { "name": "Django", "logo": "/logos/django.png", "position": [7, -4, 2] },
+        { "name": "MySQL", "logo": "/logos/mysql-logo-pure.png", "position": [4, -5, -1] }
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "position": [-5, 2, 0],
+      "projects": [
+        { "name": "CSS", "logo": "/logos/css-3.png", "position": [-7, 4, -2] },
+        { "name": "HTML", "logo": "/logos/html-1.png", "position": [-4, 5, 1] },
+        { "name": "React", "logo": "/logos/react-2.png", "position": [-5, -1, 2] }
+      ]
+    },
+    {
+      "name": "Three.js",
+      "position": [0, 0, -3],
+      "projects": [
+        { "name": "Este Portafolio", "position": [0, 2, -5] }
+      ]
+    }
+  ]
+}

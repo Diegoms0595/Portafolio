@@ -1,0 +1,144 @@
+/* --- ESTILOS GENERALES Y NUEVAS SECCIONES --- */
+:root {
+    --primary-glow-color: rgba(0, 255, 255, 0.7);
+    --primary-text-color: #f0f0f0;
+    --background-color: #00000a;
+    --container-background: rgba(20, 20, 30, 0.9);
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--background-color);
+    color: var(--primary-text-color);
+    overflow-x: hidden; /* Evita scroll horizontal */
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1, h2 {
+    font-weight: 700;
+}
+
+h1 { font-size: 3em; margin-bottom: 0.2em; }
+h2 { font-size: 2.2em; margin-bottom: 0.5em; }
+
+/* SECCIÓN 1: HERO (INTRO) */
+#hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    text-align: left;
+}
+
+.profile-picture {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-glow-color);
+    box-shadow: 0 0 20px var(--primary-glow-color);
+}
+
+.hero-text .subtitle {
+    font-size: 1.2em;
+    font-weight: 300;
+    color: var(--primary-glow-color);
+    margin-bottom: 20px;
+}
+
+.hero-text .intro {
+    line-height: 1.6;
+}
+
+/* SECCIÓN 2: CONSTELACIÓN */
+#constellation-section {
+    height: 100vh;
+    padding: 0;
+    max-width: none; /* Ocupa todo el ancho */
+    position: relative;
+}
+
+#constellation-container {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #888;
+    font-size: 0.9em;
+    animation: fadeInOut 3s infinite;
+}
+
+@keyframes fadeInOut {
+    0%, 100% { opacity: 0; }
+    50% { opacity: 1; }
+}
+
+/* SECCIÓN 3: CONTACTO */
+#contact .contact-links {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+#contact a {
+    color: var(--primary-text-color);
+    text-decoration: none;
+    font-size: 1.1em;
+    border: 1px solid #555;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+#contact a:hover {
+    color: var(--background-color);
+    background-color: var(--primary-glow-color);
+    border-color: var(--primary-glow-color);
+    box-shadow: 0 0 15px var(--primary-glow-color);
+}
+
+
+/* --- TUS ESTILOS ORIGINALES (integrados aquí) --- */
+canvas { display: block; }
+.skill-container .logo { max-width: 60px; max-height: 60px; width: auto; height: auto; }
+.project-container { position: relative; pointer-events: auto; cursor: pointer; display: flex; justify-content: center; align-items: center; }
+.project-container .logo { max-width: 40px; max-height: 40px; }
+.project-container .text { color: #fff; font-family: sans-serif; font-size: 14px; padding: 5px 10px; background: rgba(0, 0, 0, 0.7); border-radius: 5px; }
+.tooltip { position: absolute; bottom: 120%; left: 50%; transform: translateX(-50%); background: var(--container-background); border: 1px solid rgba(100, 200, 255, 0.5); color: #fff; padding: 10px; border-radius: 5px; font-size: 14px; font-family: sans-serif; width: 220px; text-align: center; pointer-events: none; opacity: 0; transition: opacity 0.3s ease; }
+.project-container:hover .tooltip { opacity: 1; }
+
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 768px) {
+    h1 { font-size: 2.5em; }
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .profile-picture {
+        width: 150px;
+        height: 150px;
+    }
+}

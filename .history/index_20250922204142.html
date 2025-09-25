@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego MS - Portfolio Interactivo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="constellation-container"></div>
+
+    <div id="overlay-content">
+        <main class="profile-card">
+            <img src="assets/tu-foto.jpg" alt="Foto profesional de Diego" class="profile-picture">
+            <h1>Diego MS</h1>
+            <p class="subtitle">Desarrollador Web | Diseño Interactivo</p>
+            <p class="intro">
+                ¡Hola! Soy un desarrollador que transforma ideas en experiencias web dinámicas.
+                Explora mis proyectos y habilidades en esta constelación interactiva.
+            </p>
+        </main>
+        
+        <footer class="contact-links">
+            <a href="mailto:tu-email@example.com" title="Email">✉️</a>
+            <a href="https://www.linkedin.com/in/tu-usuario/" target="_blank" title="LinkedIn">🔗</a>
+            <a href="https://github.com/tu-usuario" target="_blank" title="GitHub">💻</a>
+        </footer>
+    </div>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.163.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.163.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="main.js"></script>
+
+</body>
+</html>

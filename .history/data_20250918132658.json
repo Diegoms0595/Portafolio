@@ -1,0 +1,47 @@
+{
+  "skills": [
+    {
+      "name": "JavaScript",
+      "position": [4, 2, 0],
+      "projects": [
+        {
+          "name": "E-commerce Platform",
+          "url": "#",
+          "position": [5.5, 3.5, 1.5]
+        },
+        {
+          "name": "Data Visualization",
+          "url": "#",
+          "position": [6, 0.5, -1]
+        }
+      ]
+    },
+    {
+      "name": "React",
+      "position": [-4, -2, 0],
+      "projects": [
+        {
+          "name": "Mobile App UI",
+          "url": "#",
+          "position": [-5.5, -0.5, -1]
+        }
+      ]
+    },
+    {
+      "name": "Node.js",
+      "position": [0, 5, 0],
+      "projects": [
+        {
+          "name": "API Service",
+          "url": "#",
+          "position": [0, 7, 0.5]
+        },
+        {
+          "name": "Real-time Chat",
+          "url": "#",
+          "position": [-1.5, 6, -1.5]
+        }
+      ]
+    }
+  ]
+}

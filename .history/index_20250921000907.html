@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constelación de Habilidades</title>
+    <style>
+        body { margin: 0; overflow: hidden; background-color: #00000a; }
+        canvas { display: block; }
+        .label {
+            color: #ffffff;
+            font-family: sans-serif;
+            padding: 5px 10px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 5px;
+        }
+        .logo-container {
+            /* Dejamos este como estaba, no necesita cambios */
+        }
+        
+        /* --- AQUÍ ESTÁ LA ÚNICA MODIFICACIÓN --- */
+        .logo-image {
+            /* Usamos max-width y max-height para unificar el tamaño */
+            max-width: 60px;   /* Puedes ajustar este valor */
+            max-height: 60px;  /* Puedes ajustar este valor */
+            
+            /* Esto mantiene la proporción original sin estirar la imagen */
+            width: auto;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.163.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.163.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>

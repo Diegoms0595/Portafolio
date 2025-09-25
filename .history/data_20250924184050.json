@@ -1,0 +1,94 @@
+{
+  "skills": [
+    {
+      "name": "Python",
+      "logo": "logos/python.png",
+      "position": [6, 3, 2]
+    },
+    {
+      "name": "JavaScript",
+      "logo": "logos/js.png",
+      "position": [-6, 3, 0]
+    },
+    {
+      "name": "PHP",
+      "logo": "logos/php.png",
+      "position": [0, -6, 0]
+    },
+    {
+      "name": "HTML",
+      "logo": "logos/html.png",
+      "position": [-5, -4, 1]
+    },
+    {
+      "name": "CSS",
+      "logo": "logos/css.png",
+      "position": [5, -4, -1]
+    },
+    {
+      "name": "A little bit about me",
+      "position": [0, 0, 0],
+      "pageUrl": "about.html"
+      
+    }
+  ],
+  "projects": [
+    {
+      "skill": "Python",
+      "name": "Inventory System management",
+      "position": [7, 1, 1],
+      "description": "A simple Python-based inventory management system...",
+      "url": "https://github.com/Diegoms0595/inventory-management-system"
+    },
+    {
+      "skill": "JavaScript",
+      "name": "React App",
+      "logo": "logos/react.png",
+      "position": [-8, 1, -1],
+      "description": "Interfaz de usuario para una aplicación de e-commerce...",
+      "url": "#"
+    },
+    {
+      "skill": "JavaScript",
+      "name": "Memory Matching Card Game",
+      "position": [-7, 5, 4],
+      "description": "A grid of face-down cards the user clicks to flip...",
+      "url": "https://github.com/risa0110/js-mini-app-2"
+    },
+    {
+      "skill": "JavaScript",
+      "name": "Quiz app",
+      "position": [-9, 3, 2],
+      "description": "This is a quiz application built with Vue.js...",
+      "url": "https://github.com/Choriiii/final-project-vuex"
+    },
+    {
+      "skill": "PHP",
+      "name": "Hotel room booking system",
+      "position": [2, -7, -1],
+      "description": "PHP file that generates a hotel reservation form...",
+      "url": "https://github.com/laegel123/hotel-reservation-system"
+    },
+    {
+      "skill": "HTML",
+      "name": "chocobrat-bakery-website",
+      "position": [-7, -5, 2],
+      "description": "Landing Page For Bakery Website",
+      "url": "https://github.com/Diegoms0595/retail-dashboard-app"
+    },
+    {
+      "skill": "HTML",
+      "name": "Final Project",
+      "position": [-4, -2, 6],
+      "description": "This project is intended to display a product...",
+      "url": "https://github.com/Diegoms0595/Final-Project"
+    },
+    {
+      "skill": "CSS",
+      "name": "Responsive Tailwind Website",
+      "position": [7, -5, -2],
+      "description": "Resposive tailwind website",
+      "url": "https://github.com/CatherinneJ/responsive-tailwind-website"
+    }
+  ]
+}

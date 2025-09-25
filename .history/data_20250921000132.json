@@ -1,0 +1,80 @@
+{
+  "skills": [
+    {
+      "name": "Python",
+      "logo": "logos/python.png",
+      "position": [6, 3, 0],
+      "projects": [
+        {
+          "name": "API con Django",
+          "position": [7, 1, 1]
+        },
+        {
+          "name": "Web Scraper",
+          "position": [8, 4, -1]
+        }
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "logo": "logos/javascript-1.png",
+      "position": [-6, 3, 0],
+      "projects": [
+        {
+          "name": "React",
+          "logo": "logos/react.png",
+          "position": [-8, 1, -1]
+        },
+        {
+          "name": "Node.js Backend",
+          "position": [-7, 5, 1]
+        }
+      ]
+    },
+    {
+      "name": "PHP",
+      "logo": "logos/php.png",
+      "position": [0, -6, 0],
+      "projects": [
+        {
+          "name": "Sitio con Laravel",
+          "position": [2, -7, 1]
+        },
+        {
+          "name": "Plugin de WordPress",
+          "position": [-2, -7, -1]
+        }
+      ]
+    },
+    {
+      "name": "HTML",
+      "logo": "logos/html.png",
+      "position": [-5, -4, 1],
+      "projects": [
+        {
+          "name": "Maquetación Web",
+          "position": [-6, -6, 2]
+        },
+        {
+          "name": "Formularios Interactivos",
+          "position": [-4, -2, 0]
+        }
+      ]
+    },
+    {
+      "name": "CSS",
+      "logo": "logos/css.png",
+      "position": [5, -4, -1],
+      "projects": [
+        {
+          "name": "Diseño Responsivo",
+          "position": [6, -6, -2]
+        },
+        {
+          "name": "Animaciones CSS",
+          "position": [4, -2, 0]
+        }
+      ]
+    }
+  ]
+}

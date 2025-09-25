@@ -1,0 +1,107 @@
+{
+  "skills": [
+    {
+      "name": "Python",
+      "logo": "logos/python.png",
+      "position": [6, 3, 2]
+    },
+    {
+      "name": "JavaScript",
+      "logo": "logos/js.png", "position": [-6, 3, 0]
+    },
+    {
+      "name": "PHP",
+      "logo": "logos/php.png",
+      "position": [0, -6, 0]
+    },
+    {
+      "name": "HTML",
+      "logo": "logos/html.png",
+      "position": [-5, -4, 1]
+    },
+    {
+      "name": "CSS",
+      "logo": "logos/css.png",
+      "position": [5, -4, -1]
+    }
+  ],
+  "projects": [
+    {
+      "skill": "Python",
+      "name": "Inventory System management",
+      "position": [7, 1, 1],
+      "description": "A simple Python-based inventory management system that allows you to manage product inventory with basic CRUD operations.",
+      "url": "https://github.com/Diegoms0595/inventory-management-system"
+    },
+    {
+      "skill": "Python",
+      "name": "Web Scraper",
+      "position": [8, 4, -3],
+      "description": "Script para extraer datos de precios de productos de forma automatizada.",
+      "url": "#"
+    },
+    {
+      "skill": "JavaScript",
+      "name": "React App",
+      "logo": "logos/react.png", "position": [-8, 1, -1],
+      "description": "Interfaz de usuario para una aplicación de e-commerce construida con React.",
+      "url": "#"
+    },
+    {
+      "skill": "JavaScript",
+      "name": "Memory Matching Card Game",
+      "position": [-7, 5, 4],
+      "description": "A grid of face-down cards the user clicks to flip. Match pairs to win. Use emojis and simple card visuals. Game resets when all pairs are matched.",
+      "url": "https://github.com/risa0110/js-mini-app-2"
+    },
+    {
+      "skill": "JavaScript",
+      "name": "Quiz app",
+      "position": [-9, 3, 2],
+      "description": "This is a quiz application built with Vue.js and Pinia for state management.",
+      "url": "#"
+    },
+    {
+      "skill": "PHP",
+      "name": "Sistema de Login",
+      "position": [-2, -7, 1],
+      "description": "Módulo de autenticación de usuarios con sesiones y hashing de contraseñas.",
+      "url": "#"
+    },
+    {
+      "skill": "PHP",
+      "name": "Hotel room booking system",
+      "position": [2, -7, -1],
+      "description": " PHP file that generates a hotel reservation form, using JavaScript to dynamically fetch room data and submit the booking asynchronously.",
+      "url": "https://github.com/laegel123/hotel-reservation-system"
+    },
+    {
+      "skill": "HTML",
+      "name": "chocobrat-bakery-website",
+      "position": [-7, -5, 2],
+      "description": "Landing Page For Bakery Website",
+      "url": "https://github.com/Diegoms0595/retail-dashboard-app"
+    },
+    {
+      "skill": "HTML",
+      "name": "Final Project",
+      "position": [-4, -2, 6],
+      "description": "This project is intended to display a product by showcasing everything I have learned from this class. It combines HTML5 and CSS3 techniques to create a complete and functional website for a bike brand.",
+      "url": "https://github.com/Diegoms0595/Final-Project"
+    },
+    {
+      "skill": "CSS",
+      "name": "Responsive Tailwind Website",
+      "position": [7, -5, -2],
+      "description": "Resposive tailwind website",
+      "url": "https://github.com/CatherinneJ/responsive-tailwind-website"
+    },
+    {
+      "skill": "CSS",
+      "name": "Grid Layout",
+      "position": [4, -2, 0],
+      "description": "Maquetación compleja utilizando CSS Grid para una galería de productos.",
+      "url": "#"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+// A confirmation message to check if this file is running
+console.log("main.js is running");
+
+// The libraries are now available as global variables (THREE, OrbitControls, etc.)
+// We no longer need import statements here.
+
+// --- Scene, Camera, and Renderer setup ---
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+camera.position.z = 10;
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setSize(window.innerWidth, window.innerHeight);
+document.body.appendChild(renderer.domElement);
+
+// Add CSS2DRenderer for text labels
+const labelRenderer = new THREE.CSS2DRenderer();
+labelRenderer.setSize(window.innerWidth, window.innerHeight);
+labelRenderer.domElement.style.position = 'absolute';
+labelRenderer.domElement.style.top = '0px';
+document.body.appendChild(labelRenderer.domElement);
+
+// --- OrbitControls for camera interaction ---
+const controls = new THREE.OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true; 
+
+// --- The Animation Loop ---
+function animate() {
+  requestAnimationFrame(animate);
+
+  controls.update();
+
+  renderer.render(scene, camera);
+  labelRenderer.render(scene, camera);
+}
+animate();
+
+// --- Handle Window Resizing ---
+window.addEventListener('resize', () => {
+  camera.aspect = window.innerWidth / window.innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  labelRenderer.setSize(window.innerWidth, window.innerHeight);
+});
+
+// --- Load the data and create constellation objects ---
+async function loadDataAndCreateConstellation() {
+  const response = await fetch('./data.json');
+  const data = await response.json();
+
+  const skillMaterial = new THREE.MeshStandardMaterial({ color: 0x00ffff, emissive: 0x00ffff, emissiveIntensity: 5 });
+  const projectMaterial = new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xffffff, emissiveIntensity: 2 });
+  const lineMaterial = new THREE.LineBasicMaterial({ color: 0x808080 });
+
+  const ambientLight = new THREE.AmbientLight(0xffffff, 0.5);
+  scene.add(ambientLight);
+
+  data.skills.forEach(skill => {
+    const skillPosition = new THREE.Vector3(...skill.position);
+
+    const pointLight = new THREE.PointLight(0x00ffff, 200, 5);
+    pointLight.position.copy(skillPosition);
+    scene.add(pointLight);
+
+    const skillGeometry = new THREE.SphereGeometry(0.2, 32, 32);
+    const skillMesh = new THREE.Mesh(skillGeometry, skillMaterial);
+    skillMesh.position.copy(skillPosition);
+    scene.add(skillMesh);
+    
+    const skillLabelDiv = document.createElement('div');
+    skillLabelDiv.className = 'label';
+    skillLabelDiv.textContent = skill.name;
+    const skillLabel = new THREE.CSS2DObject(skillLabelDiv);
+    skillLabel.position.copy(skillPosition);
+    scene.add(skillLabel);
+
+    skill.projects.forEach(project => {
+      const projectPosition = new THREE.Vector3(...project.position);
+
+      const projectPointLight = new THREE.PointLight(0xffffff, 50, 2);
+      projectPointLight.position.copy(projectPosition);
+      scene.add(projectPointLight);
+
+      const projectGeometry = new THREE.SphereGeometry(0.1, 32, 32);
+      const projectMesh = new THREE.Mesh(projectGeometry, projectMaterial);
+      projectMesh.position.copy(projectPosition);
+      scene.add(projectMesh);
+
+      const projectLabelDiv = document.createElement('div');
+      projectLabelDiv.className = 'label';
+      projectLabelDiv.textContent = project.name;
+      const projectLabel = new THREE.CSS2DObject(projectLabelDiv);
+      projectLabel.position.copy(projectPosition);
+      scene.add(projectLabel);
+
+      const points = [];
+      points.push(skillPosition);
+      points.push(projectPosition);
+
+      const lineGeometry = new THREE.BufferGeometry().setFromPoints(points);
+      const line = new THREE.Line(lineGeometry, lineMaterial);
+      scene.add(line);
+    });
+  });
+}
+
+loadDataAndCreateConstellation();

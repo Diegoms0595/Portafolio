@@ -1,0 +1,58 @@
+{
+  "skills": [
+    {
+      "name": "Python",
+      "logo": "logos/python.png",
+      "position": [6, 3, 0]
+    },
+    {
+      "name": "JavaScript",
+      "logo": "logos/javascript-1.png", "position": [-6, 3, 0]
+    },
+    {
+      "name": "PHP",
+      "logo": "logos/php.png",
+      "position": [0, -6, 0]
+    },
+    {
+      "name": "HTML",
+      "logo": "logos/html.png",
+      "position": [-5, -4, 1]
+    },
+    {
+      "name": "CSS",
+      "logo": "logos/css.png",
+      "position": [5, -4, -1]
+    }
+  ],
+  "projects": [
+    {
+      "skill": "Python",
+      "name": "API con Django",
+      "position": [7, 1, 1],
+      "description": "Backend robusto para una aplicación móvil, con autenticación JWT.",
+      "url": "https://github.com/tu_usuario/tu_repo_django"
+    },
+    {
+      "skill": "Python",
+      "name": "Web Scraper",
+      "position": [8, 4, -1],
+      "description": "Script para extraer datos de precios de productos de forma automatizada.",
+      "url": "https://github.com/tu_usuario/tu_repo_scraper"
+    },
+    {
+      "skill": "JavaScript",
+      "name": "React App",
+      "logo": "logos/react.png", "position": [-8, 1, -1],
+      "description": "Interfaz de usuario para una aplicación de e-commerce construida con React.",
+      "url": "https://github.com/tu_usuario/tu_repo_react"
+    },
+    {
+      "skill": "JavaScript",
+      "name": "Node.js Backend",
+      "position": [-7, 5, 1],
+      "description": "Servidor con Express.js para manejar peticiones de una app en tiempo real.",
+      "url": "https://github.com/tu_usuario/tu_repo_nodejs"
+    }
+  ]
+}
