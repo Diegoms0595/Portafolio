@@ -1,17 +1,53 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <title>About Me</title>
-    <style>
-        body { background-color: #00000a; color: #f0f0f0; font-family: sans-serif; text-align: center; padding-top: 50px; }
-        a { color: #00ffff; }
-    </style>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="about.css">
+
 </head>
 <body>
-    <h1>A little bit about me...</h1>
-    <p>Aquí puedes escribir tu biografía, tu experiencia, etc.</p>
-    <br>
-    <a href="index.html">Back to the Portfolio</a>
+    <div class="container">
+        <div class="card">
+            <h1></h1>
+            <p class="bio">
+             
+            </p>
+
+            <hr>
+
+            <h2>Upcoming Project: Online Bookstore with Django</h2>
+            
+            <div class="project-details">
+                <p>
+                    A dynamic web application built with Python and Django to manage a library's catalog and borrowing system,
+                    ideal for a small library.
+                </p>
+                
+                <h3><i class="fas fa-cogs"></i> Core Features</h3>
+                <ul>
+                    <li>Efficiently tracks books, authors, genres, and individual book copies.</li>
+                    <li>Manages user accounts and logs borrowing history with due dates.</li>
+                </ul>
+
+                <h3><i class="fas fa-laptop-code"></i> Technology</h3>
+                <ul>
+                    <li>Powered by a Django backend and a SQLite database.</li>
+                    <li>Built with a clean, scalable, and efficient data model.</li>
+                </ul>
+                
+                <h3><i class="fas fa-bullseye"></i> Purpose</h3>
+                <ul>
+                    <li>A practical demonstration of a full-stack application for cataloging and circulation management.</li>
+                </ul>
+            </div>
+            
+            <a href="index.html" class="button">← Back to Portfolio</a>
+        </div>
+    </div>
 </body>
 </html>

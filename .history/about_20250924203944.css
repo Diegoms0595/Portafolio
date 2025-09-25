@@ -1,0 +1,27 @@
+/* =================================
+   ESTILOS EXCLUSIVOS PARA LA PÁGINA "ABOUT ME"
+   ================================= */
+
+/* --- Estilos para el layout y la tarjeta --- */
+body { 
+    /* Nota: Repetirás algunos estilos base como background y font */
+    background-color: #00000a; 
+    color: #f0f0f0; 
+    font-family: 'Roboto', sans-serif; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 800px;
+    /* ...etc... */
+}
+
+.card {
+    background-color: #0a0a14;
+    /* ...etc... */
+}
+
+/* ...pega el resto de los estilos aquí (botón, listas, animación)... */
